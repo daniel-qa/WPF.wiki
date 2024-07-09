@@ -1,6 +1,6 @@
 # WPF的Visibility可视性属性
 
-WPF的Visibility可视性属性有三种值：**Collapsed、Hidden、Visible**。
+**WPF 的 Visibility可视性属性有三种值： Collapsed、Hidden、Visible**。
 
 **Collapsed与Hidden相比，有非常大的优势，Hidden仅仅是属性设为不可视，但是属性在画面上依然占有空间**。然而**使用Collapsed的话，在不可视的基础上，它还能将属性在画面上的占位符清除，属性将彻底不影响画面**。所以，某些时候使用Collapsed将更为合理。
 
