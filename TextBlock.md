@@ -38,3 +38,22 @@ InfoWindow.xaml
 * **在這個範例中，InfoWindow.xaml 中的 TextBlock 被包裹在一個 ScrollViewer 中，這樣即使文字很長，用戶仍然可以滾動查看所有內容**。
 
 * **TextWrapping="Wrap" 屬性設置文字換行，使得文字內容能夠適應視窗大小並自動換行顯示**。
+
+
+* 在主視窗中打開 InfoWindow
+
+在你的主視窗程式碼中，可以添加一個按鈕或者在合適的事件處理方法中來打開這個 InfoWindow：
+
+
+
+```
+private void OpenInfoWindowButton_Click(object sender, RoutedEventArgs e)
+{
+    InfoWindow infoWindow = new InfoWindow();
+    infoWindow.Owner = this; // 設置主視窗為 InfoWindow 的擁有者，可選
+    infoWindow.ShowDialog();
+}
+```
+在這個例子中，假設有一個按鈕 OpenInfoWindowButton，當按下該按鈕時，會打開 InfoWindow 視窗並顯示其中的長文本資訊。使用 ShowDialog() 方法來顯示視窗，這樣會阻塞用戶對主視窗的操作，直到 InfoWindow 被關閉為止。
+
+這樣就可以實現在 WPF 中顯示一個可以顯示較長文字資訊的自訂視窗了。
