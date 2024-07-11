@@ -40,7 +40,7 @@ InfoWindow.xaml
 * **TextWrapping="Wrap" 屬性設置文字換行，使得文字內容能夠適應視窗大小並自動換行顯示**。
 
 
-* 在主視窗中打開 InfoWindow
+## 在主視窗中打開 InfoWindow
 
 在你的主視窗程式碼中，可以添加一個按鈕或者在合適的事件處理方法中來打開這個 InfoWindow：
 
