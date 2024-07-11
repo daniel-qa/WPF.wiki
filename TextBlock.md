@@ -57,3 +57,9 @@ private void OpenInfoWindowButton_Click(object sender, RoutedEventArgs e)
 在這個例子中，假設有一個按鈕 OpenInfoWindowButton，當按下該按鈕時，會打開 InfoWindow 視窗並顯示其中的長文本資訊。使用 ShowDialog() 方法來顯示視窗，這樣會阻塞用戶對主視窗的操作，直到 InfoWindow 被關閉為止。
 
 這樣就可以實現在 WPF 中顯示一個可以顯示較長文字資訊的自訂視窗了。
+
+## 設定文字內容
+
+```
+textBlock.Text = "Dynamic text content";
+```
