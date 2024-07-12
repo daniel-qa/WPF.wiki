@@ -1,6 +1,6 @@
 # 基礎UI元件
 
 
-## [TextBlock](https://github.com/daniel-qa/WPF/wiki/%E5%9F%BA%E7%A4%8EUI%E5%85%83%E4%BB%B6#textblock)
+## [TextBlock](https://github.com/daniel-qa/WPF/wiki/TextBlock)
 
 ## [對話框](https://github.com/daniel-qa/WPF/wiki/%E5%B0%8D%E8%A9%B1%E6%A1%86)
