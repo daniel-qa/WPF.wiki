@@ -34,3 +34,39 @@ public partial class MainWindow : Window
 * 首先，我們需要**定義一個資料模型來表示每個項目的資料**，並在其中**包含文字內容和文字顏色**。
 
 ```
+using System.ComponentModel;
+using System.Windows.Media;
+
+public class MyDataItem : INotifyPropertyChanged
+{
+    private string text;
+    public string Text
+    {
+        get { return text; }
+        set
+        {
+            text = value;
+            OnPropertyChanged("Text");
+        }
+    }
+
+    private Brush textColor;
+    public Brush TextColor
+    {
+        get { return textColor; }
+        set
+        {
+            textColor = value;
+            OnPropertyChanged("TextColor");
+        }
+    }
+
+    public event PropertyChangedEventHandler PropertyChanged;
+
+    protected virtual void OnPropertyChanged(string propertyName)
+    {
+        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+    }
+}
+
+```
