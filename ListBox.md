@@ -71,7 +71,41 @@ namespace ListBoxExample
 ```
 
 
+## 新增一筆資料，並改變文字顏色
 
+```
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            string newText = "這是新的文字"; // 新增的文字內容
+            Brush textColor = Brushes.Red; // 新增的文字顏色，這裡示範為紅色
+
+            AddListData(newText);
+        }
+
+        void AddListData(string myData, Brush textColor = null)
+        {
+            string newText = myData; // 使用傳入的參數作為文字內容
+
+            // 建立新的 ListBoxItem
+            ListBoxItem newItem = new ListBoxItem();
+
+            // 設定文字內容
+            newItem.Content = newText;
+
+            // 設定文字顏色，如果未指定，則預設為黑色
+            newItem.Foreground = textColor ?? Brushes.Blue;
+
+            // 將新的 ListBoxItem 加入到 ListBox 中
+            myListBox.Items.Add(newItem);
+        }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            // 清除文字
+            myListBox.Items.Clear();
+        }
+```
 
 
 
