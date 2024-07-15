@@ -5,3 +5,6 @@
 https://hackmd.io/@leoho0722/rJtBdJFJc/https%3A%2F%2Fhackmd.io%2F%40leoho0722%2Frkaj8tXH9
 
 https://ithelp.ithome.com.tw/articles/10192829
+
+
+![](https://learn.microsoft.com/zh-tw/dotnet/architecture/maui/media/mvvm-pattern.png)
