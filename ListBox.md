@@ -26,3 +26,7 @@ public partial class MainWindow : Window
     }
 }
 ```
+
+## 修改文字顏色
+
+如果你**想要對已經存在於 ListBox 中的特定項目設定文字顏色**，你可以**使用 DataTemplate 的方式來實現這個需求**。這樣做可以**利用資料繫結**的方式，**更容易地管理和更新項目的屬性**。
