@@ -14,5 +14,4 @@
          
     </Application.Resources>
 </Application>
-
 ```
