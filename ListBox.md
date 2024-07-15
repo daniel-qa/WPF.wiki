@@ -1,6 +1,6 @@
 # ListBox
 
-* 按下按鈕後直接新增一筆文字到 ListBox 中
+## 按下按鈕後直接新增一筆文字到 ListBox 中
 
 ```
 using System.Windows;
@@ -28,6 +28,42 @@ public partial class MainWindow : Window
 ```
 
 ## 新增時，設定文字顏色
+
+```
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Media;
+
+namespace ListBoxExample
+{
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            string newText = "這是新的文字"; // 新增的文字內容
+            Brush textColor = Brushes.Red; // 新增的文字顏色，這裡示範為紅色
+
+            // 建立新的 ListBoxItem
+            ListBoxItem newItem = new ListBoxItem();
+
+            // 設定文字內容
+            newItem.Content = newText;
+
+            // 設定文字顏色
+            newItem.Foreground = textColor;
+
+            // 將新的 ListBoxItem 加入到 ListBox 中
+            myListBox.Items.Add(newItem);
+        }
+    }
+}
+```
+
 
 
 
