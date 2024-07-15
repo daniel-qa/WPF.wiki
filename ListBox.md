@@ -27,7 +27,7 @@ public partial class MainWindow : Window
 }
 ```
 
-## 新增時，設定文字顏色
+## 新增時，設定文字顏色，清除內容
 
 ```
 using System.Windows;
@@ -59,6 +59,12 @@ namespace ListBoxExample
 
             // 將新的 ListBoxItem 加入到 ListBox 中
             myListBox.Items.Add(newItem);
+        }
+
+        private void ClearButton_Click(object sender, RoutedEventArgs e)
+        {
+            // 清除 ListBox 中的所有項目
+            myListBox.Items.Clear();
         }
     }
 }
