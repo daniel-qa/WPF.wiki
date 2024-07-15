@@ -16,7 +16,7 @@
 </Application>
 ```
 
-x:Class="demo.App"：指定了这个应用程序类的名称为 App，它的完整名称空间是 demo。
+**x:Class="demo.App"：指定了这个应用程序类的名称为 App**，它的**完整名称空间是 demo**。
 
 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 和 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"：定义了默认的命名空间 http://schemas.microsoft.com/winfx/2006/xaml/presentation 和 xaml 命名空间。这些命名空间是 WPF XAML 的标准命名空间，用于引用 WPF 中的各种元素和属性。
 
