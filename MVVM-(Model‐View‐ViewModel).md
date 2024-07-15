@@ -19,7 +19,7 @@ https://ithelp.ithome.com.tw/articles/10192829
 用 Data Binding 的方式與 View/ViewController 溝通，使 ViewModel 可以不用知道是哪個 View/ViewController
 商業邏輯不用與 UI 綁在一起，讓 ViewController 可以瘦身
 ViewModel 相對容易執行單元測試 (Unit Test)
-
+```
 
 * MVVM 的缺點
 ```
