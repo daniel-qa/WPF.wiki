@@ -2,6 +2,8 @@
 
 [#](https://blog.csdn.net/Andrewniu/article/details/83578871)
 
+[#](https://learn.microsoft.com/zh-tw/dotnet/api/system.windows.threading.dispatcher.invoke?view=windowsdesktop-8.0)
+
 在此重新学习一下Dispatcher.Invoke的定义：
 
 从主 UI 线程派生的后台线程不能更新的内容 
