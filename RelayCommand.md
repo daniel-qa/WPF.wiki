@@ -68,3 +68,13 @@ CanExecuteChanged 事件：
 public event EventHandler CanExecuteChanged：实现 ICommand 接口中的事件，用于在命令的可执行状态发生变化时通知外部。
 这里使用 CommandManager.RequerySuggested 来触发事件的通知，以便重新查询命令的可执行状态。
 ```
+
+* 为什么使用 RelayCommand？
+
+**分离关注点：RelayCommand 将命令逻辑与视图模型分离，使代码更具可维护性和可测试性。**
+
+**重用性：可以在不同的视图模型中重用相同的命令逻辑，避免代码重复。**
+
+支持命令绑定：通过实现 ICommand 接口，支持WPF等框架中的命令绑定机制，使得视图与视图模型的交互更加灵活和直观。
+
+总之，RelayCommand 是一种强大的工具，可以帮助开发人员有效地实现MVVM模式中的命令处理逻辑。
