@@ -57,11 +57,14 @@ execute：表示命令执行时要调用的方法或操作。
 canExecute：一个可选参数，表示用于确定命令是否可以执行的方法或条件。
 CanExecute 方法：
 
-public bool CanExecute(object parameter)：实现 ICommand 接口中的方法，用于确定命令是否可以执行。如果 _canExecute 为 null，或者调用 _canExecute(parameter) 返回 true，则命令可以执行。
+public bool CanExecute(object parameter)：实现 ICommand 接口中的方法，用于确定命令是否可以执行。
+如果 _canExecute 为 null，或者调用 _canExecute(parameter) 返回 true，则命令可以执行。
 Execute 方法：
 
-public void Execute(object parameter)：实现 ICommand 接口中的方法，用于执行命令。它调用存储在 _execute 字段中的操作，并将 parameter 作为参数传递给该操作。
+public void Execute(object parameter)：实现 ICommand 接口中的方法，用于执行命令。
+它调用存储在 _execute 字段中的操作，并将 parameter 作为参数传递给该操作。
 CanExecuteChanged 事件：
 
-public event EventHandler CanExecuteChanged：实现 ICommand 接口中的事件，用于在命令的可执行状态发生变化时通知外部。这里使用 CommandManager.RequerySuggested 来触发事件的通知，以便重新查询命令的可执行状态。
+public event EventHandler CanExecuteChanged：实现 ICommand 接口中的事件，用于在命令的可执行状态发生变化时通知外部。
+这里使用 CommandManager.RequerySuggested 来触发事件的通知，以便重新查询命令的可执行状态。
 ```
