@@ -1,5 +1,7 @@
 # WPF Dispatcher.Invoke和Dispatcher.BeginInvoke的區別
 
+[#](https://blog.csdn.net/Andrewniu/article/details/83578871)
+
 在此重新学习一下Dispatcher.Invoke的定义：
 
 从主 UI 线程派生的后台线程不能更新的内容 
