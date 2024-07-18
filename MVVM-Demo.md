@@ -82,11 +82,10 @@ public partial class MainWindow : Window
         DataContext = ViewModel;
     }
 }
-
-
-
 ```
 
+這樣就完成了一個簡單的WPF MVVM應用程序。
+在這個例子中，當用戶點擊 Button時，會觸發 ViewModel中的ChangeTextCommand，修改 DisplayText的值，這樣就實現了View和ViewModel的解耦和。
 
 ***
 
