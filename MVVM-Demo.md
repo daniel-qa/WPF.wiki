@@ -1,11 +1,11 @@
 # MVVM Demo
 
-**MVVM（Model-View-ViewModel）**是一种软件架构模式，常用于构建用户界面（UI）层的应用程序。
+MVVM（Model-View-ViewModel）是一种软件架构模式，常用于构建用户界面（UI）层的应用程序。
 
 它将应用程序分为三个主要部分：**模型（Model）、视图（View）和视图模型（ViewModel）**。下面是一个简单的MVVM示例说明：
 
 
-首先，我們需要**定義一個 ViewModel**，這個 ViewModel將包含我們的**業務邏輯和數據**：
+* 首先，我們需要**定義一個 ViewModel**，這個 ViewModel將包含我們的**業務邏輯和數據**：
 
 
 ```
