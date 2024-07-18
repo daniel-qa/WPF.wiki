@@ -65,7 +65,7 @@ public class ViewModel : INotifyPropertyChanged
 
 **在這個XAML文件中，我們將 TextBlock的Text屬性綁定到 ViewModel中的 DisplayText屬性，並且將Button的Command屬性綁定到ViewModel中的ChangeTextCommand命令**。
 
-最後，**在Code-behind中將View和ViewModel聯繫起來**：
+最後，**在 Code-behind 中將 View 和 ViewModel 聯繫起來**：
 
 ```
 // MainWindow.xaml.cs
