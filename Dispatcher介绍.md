@@ -1,3 +1,9 @@
+# Dispatcher介绍
+
+
+
+***
+
 # WPF Dispatcher.Invoke和Dispatcher.BeginInvoke的區別
 
 [#](https://blog.csdn.net/Andrewniu/article/details/83578871)
