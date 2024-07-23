@@ -36,3 +36,17 @@ public partial class MainWindow : Window
     }
 }
 ```
+
+* Dispatcher.Invoke
+
+同步
+
+```
+using System.Windows.Threading;
+
+// 假设你有一个 Label 控件叫做 myLabel
+myLabel.Dispatcher.Invoke(() =>
+{
+    myLabel.Content = "更新后的内容";
+});
+```
