@@ -31,3 +31,28 @@ ViewModel 相對容易執行單元測試 (Unit Test)
 (Ex：單向 or 雙向溝通)
 不易除錯，不容易找出 bug 是在 Model 還是 View
 ```
+
+
+* 在 XAML 中使用数据绑定：
+
+```
+public class MainViewModel : INotifyPropertyChanged
+{
+    private string _userName;
+    public string UserName
+    {
+        get { return _userName; }
+        set
+        {
+            _userName = value;
+            OnPropertyChanged(nameof(UserName));
+        }
+    }
+
+    // Other properties and methods
+}
+```
+
+```
+<TextBlock Text="{Binding UserName}" />
+```
