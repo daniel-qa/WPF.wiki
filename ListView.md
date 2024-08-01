@@ -79,6 +79,8 @@ public class SchoolsData
 ```
 ## xaml 要手動加入 ListView  的 data binding 
 
+**ItemsSource,DisplayMemberBinding**
+
 ```
 <Window x:Class="myListView.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
