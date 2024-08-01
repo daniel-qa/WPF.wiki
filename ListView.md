@@ -45,3 +45,7 @@ public class MainViewModel : ViewModelBase
     }
 }
 ```
+
+
+***
+* **ObservableCollection** 是WPF和其他XAML技術中常用的一種集合類型，它具有自動通知機制，可以在集合發生變更時自動通知繫結到該集合的控件，從而更新使用者界面。
