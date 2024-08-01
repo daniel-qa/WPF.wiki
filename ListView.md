@@ -120,6 +120,9 @@ namespace myListView
         public MainWindow()
         {
             InitializeComponent();
+  
+            // 創建 MainViewModel 類的實例
+            var viewModel = new MainViewModel();
 
             DataContext = new MainViewModel();
         }
