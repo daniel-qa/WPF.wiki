@@ -55,44 +55,28 @@ public class MainViewModel
         Schools = new ObservableCollection<School>(data.schools);
     }
 }
-
-
 ```
 
+## 完整的 JSON 資料模型
+
+**確保你有對應的資料模型類別 School 和 SchoolsData**，例如：
 
 ```
-* 手動建立一個 MainViewModel 類別
-
-**MainViewModel.cs**
-
-```
-using Newtonsoft.Json;
-using System.Collections.ObjectModel;
-using System.IO;
-using System.Windows;
-
-public class MainViewModel : ViewModelBase
+public class School
 {
-    private ObservableCollection<School> _schools;
-    public ObservableCollection<School> Schools
-    {
-        get { return _schools; }
-        set
-        {
-            _schools = value;
-            OnPropertyChanged(nameof(Schools));
-        }
-    }
+    public string SchoolId { get; set; }
+    public string Name { get; set; }
+    public string Status { get; set; }
+    public string Picture { get; set; }
+}
 
-    public MainViewModel()
-    {
-       // 解析 json
-       SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
-       Schools = new ObservableCollection<School>(data.schools);
-       
-    }
+public class SchoolsData
+{
+    public List<School> schools { get; set; }
 }
 ```
+
+
 
 
 ***
