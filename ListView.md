@@ -34,15 +34,32 @@ string jsonData = @"
 }";
 ```
 
+## ViewModel 修改
+
+在你的 MainViewModel 中，修改初始化 Schools 的方式，改為從解析後的 JSON 資料設定：
 
 ```
-public class School
+using Newtonsoft.Json;
+using System.Collections.ObjectModel;
+
+public class MainViewModel
 {
-    public string SchoolId { get; set; }
-    public string Name { get; set; }
-    public string Status { get; set; }
-    public string Picture { get; set; }
+    public ObservableCollection<School> Schools { get; set; }
+
+    public MainViewModel()
+    {
+        // 解析 JSON 資料
+        SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
+
+        // 設定 Schools 屬性
+        Schools = new ObservableCollection<School>(data.schools);
+    }
 }
+
+
+```
+
+
 ```
 * 手動建立一個 MainViewModel 類別
 
