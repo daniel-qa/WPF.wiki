@@ -36,19 +36,10 @@ public class MainViewModel : ViewModelBase
 
     public MainViewModel()
     {
-        // 讀取 JSON 檔案
-        string jsonFilePath = "schools.json";
-        if (File.Exists(jsonFilePath))
-        {
-            string jsonData = File.ReadAllText(jsonFilePath);
-            SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
-            Schools = new ObservableCollection<School>(data.schools);
-        }
-        else
-        {
-            MessageBox.Show("JSON 檔案不存在。");
-            Schools = new ObservableCollection<School>(); // 空的集合
-        }
+       // 解析 json
+       SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
+       Schools = new ObservableCollection<School>(data.schools);
+       
     }
 }
 ```
