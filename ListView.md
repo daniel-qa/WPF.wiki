@@ -15,7 +15,7 @@ public class School
 ```
 * 手動建立一個 MainViewModel 類別
 
-* MainViewModel.cs
+**MainViewModel.cs**
 
 ```
 using Newtonsoft.Json;
