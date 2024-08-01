@@ -77,7 +77,33 @@ public class SchoolsData
     public List<School> schools { get; set; }
 }
 ```
+## xaml 要手動加入 ListView  的 data binding 
 
+```
+<Window x:Class="myListView.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="350" Width="525">
+    <Grid>
+        <ListView ItemsSource="{Binding Schools}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="School ID" DisplayMemberBinding="{Binding SchoolId}" Width="120"/>
+                    <GridViewColumn Header="Name" DisplayMemberBinding="{Binding Name}" Width="200"/>
+                    <GridViewColumn Header="Status" DisplayMemberBinding="{Binding Status}" Width="100"/>
+                    <GridViewColumn Header="Picture" Width="200">
+                        <GridViewColumn.CellTemplate>
+                            <DataTemplate>
+                                <Image Source="{Binding Picture}" Width="100" Height="100" Stretch="UniformToFill"/>
+                            </DataTemplate>
+                        </GridViewColumn.CellTemplate>
+                    </GridViewColumn>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Window>
+```
 
 
 
