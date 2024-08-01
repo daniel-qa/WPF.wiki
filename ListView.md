@@ -38,6 +38,8 @@ string jsonData = @"
 
 在你的 MainViewModel 中，修改初始化 Schools 的方式，改為從解析後的 JSON 資料設定：
 
+**MainViewModel.cs**
+
 ```
 using Newtonsoft.Json;
 using System.Collections.ObjectModel;
