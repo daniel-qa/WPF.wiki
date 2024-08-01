@@ -4,6 +4,37 @@
 
 假設我們有以下的資料結構：
 
+## 解析 JSON 資料並設定給 Schools 屬性
+
+假設你有以下的 JSON 字串：
+
+```
+string jsonData = @"
+{
+  ""schools"": [
+    {
+      ""schoolId"": ""hbgl"",
+      ""name"": ""測試學校"",
+      ""status"": ""join"",
+      ""picture"": ""https://teammodel.blob.core.windows.net/0-public/school/05e66055-221d-454e-b172-7fd5be0ab346.png""
+    },
+    {
+      ""schoolId"": ""habook"",
+      ""name"": ""玉山學校"",
+      ""status"": ""join"",
+      ""picture"": ""https://teammodel.blob.core.windows.net/0-public/school/4af70a9a-89ce-4585-b186-af4f84abf6bb.png""
+    },
+    {
+      ""schoolId"": ""habkrd"",
+      ""name"": ""Habook RD 測試用學校"",
+      ""status"": ""join"",
+      ""picture"": """"
+    }
+  ]
+}";
+```
+
+
 ```
 public class School
 {
