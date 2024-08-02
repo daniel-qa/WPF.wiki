@@ -5,8 +5,8 @@
  關鍵字  **JsonConvert.DeserializeObject**<SchoolsData>
 
 ```
-       // 解析 JSON 資料
-        SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
+  // 解析 JSON 資料
+  SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
 ```
 
 
