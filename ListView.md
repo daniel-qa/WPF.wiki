@@ -1,5 +1,14 @@
 # ListView
 
+* 解析 Jason 的格式，(要使用 Data Schema 拆解)
+
+```
+       // 解析 JSON 資料
+        SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
+```
+
+
+
 在WPF中使用 ListView 來顯示資料是非常常見的，這裡我們會提供一個簡單的範例，展示如何使用 ListView 來顯示學校清單的基本資訊。
 
 假設我們有以下的資料結構：
