@@ -45,8 +45,12 @@ private void MyListBox_KeyDown(object sender, KeyEventArgs e)
 
 在這個事件處理器中，我們檢查當按下的按鍵是 C 並且同時按下了 Ctrl 鍵時，執行拷貝操作。具體來說：
 
-我們檢查 e.Key == Key.C 確定按下的是 C 鍵。
-我們使用 (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control 檢查是否同時按下了 Ctrl 鍵。
-如果這兩個條件都符合，我們就執行拷貝操作，將選中項目的文字內容複製到剪貼板中。
-最後，我們將 e.Handled 設置為 true，表示這個按鍵事件已經被完整處理，避免其他地方再處理這個按鍵。
+**我們檢查 e.Key == Key.C 確定按下的是 C 鍵。**
+
+**我們使用 (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control 檢查是否同時按下了 Ctrl 鍵。**
+
+**如果這兩個條件都符合，我們就執行拷貝操作，將選中項目的文字內容複製到剪貼板中。**
+
+最後，我們**將 e.Handled 設置為 true，表示這個按鍵事件已經被完整處理，避免其他地方再處理這個按鍵**。
+
 這樣就可以通過 KeyDown 事件來實現在 WPF 中讓 ListBox 的內容可以通過按下 Ctrl + C 進行拷貝的功能。
