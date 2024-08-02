@@ -2,6 +2,8 @@
 
 * 解析 Jason 的格式，(要使用 Data Schema 拆解)
 
+ 關鍵字  **JsonConvert.DeserializeObject**<SchoolsData>
+
 ```
        // 解析 JSON 資料
         SchoolsData data = JsonConvert.DeserializeObject<SchoolsData>(jsonData);
