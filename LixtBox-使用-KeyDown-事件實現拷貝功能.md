@@ -8,7 +8,7 @@
 
 2 在事件處理器中實現拷貝功能：
 
-當按下指定的按鍵（例如 Ctrl + C）時，獲取 ListBox 中選中項目的內容並複製到剪貼板。
+當按下指定的按鍵（例如 **Ctrl + C**）時，**獲取 ListBox 中選中項目的內容並複製到剪貼板**。
 
 ```
 <ListBox x:Name="myListBox" Margin="10" KeyDown="MyListBox_KeyDown">
