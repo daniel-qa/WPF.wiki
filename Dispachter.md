@@ -1,5 +1,7 @@
 # Dispachter
 
+[#](https://www.cnblogs.com/chillsrc/p/4482691.html)
+
 ## 一、Dispatcher介绍
 
 微软在WPF引入了Dispatcher，那么这个Dispatcher的主要作用是什么呢？
