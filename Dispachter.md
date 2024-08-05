@@ -14,6 +14,14 @@
 
 **Dispatcher 内部维护了一个 Thread的属性，创建 Dispatcher 时会把当前线程赋值给这个 Thread的属性**，下次遍历查找的时候就使用这个字段来匹配是否在 _dispatchers 中已经保存了当前线程的 Dispatcher。
 
+## 二、Dispatcher的继承关系
+
+     在 WPF 的类层次结构中，大部分都集中派生于 DispatcherObject 类（通过其他类）。如下图 所示，您可以看到 DispatcherObject 虚拟类正好位于 Object 下方和大多数 WPF 类的层次结构之间。 要了解他们之间的关系可以参看下面这张类继承关系图： 
+
+![](https://github.com/daniel-qa/WPF/blob/main/PIC/Dispatcher%E7%9A%84%E7%BB%A7%E6%89%BF%E5%85%B3%E7%B3%BB.png?raw=true)
+
+***
+
 * Ex
 
 ```
