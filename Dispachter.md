@@ -128,8 +128,11 @@ private void ModifyUI()
 ```   
 
 
- 
+this.Dispatcher.Invoke 方法接受两个参数：
 
+1 **DispatcherPriority.Normal**：**指定了调度的优先级**，这里使用了正常优先级，**表示这个更新操作在其他正常的 UI 操作之后执行**。
+
+2 **(ThreadStart)delegate()**：**这是一个委托，用于指定在 UI 线程上执行的代码块**。在这个例子中，使用了匿名方法（anonymous method）作为委托，用来更新 lblHello 的 Content 属性。
 
 ***
 
