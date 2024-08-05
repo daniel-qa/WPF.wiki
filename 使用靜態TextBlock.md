@@ -17,4 +17,4 @@ namespace HiTeachDetect2
 
 在這個例子中，我們直接在 HiTeachDetect2 命名空間中定義了一個靜態類 TextBlockManager。
 
-這個類中****包含了一個靜態屬性 MainTextBlock，用來保存 TextBlock 的引用**。
+這個類中**包含了一個靜態屬性 MainTextBlock，用來保存 TextBlock 的引用**。
