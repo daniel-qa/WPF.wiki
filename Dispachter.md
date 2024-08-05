@@ -2,6 +2,30 @@
 
 [#](https://www.cnblogs.com/chillsrc/p/4482691.html)
 
+* **Invoke 格式**
+
+```
+ // 使用 Dispatcher 同步更新 UI
+    this.Dispatcher.Invoke(DispatcherPriority.Normal, (ThreadStart)delegate()
+    {
+        lblHello.Content = "欢迎你光临WPF的世界,Dispatche  同步方法 ！！";
+    });
+```
+
+* **BeginInvoke 格式**
+```
+new Thread(()=>
+{
+    Application.Current.Dispatcher.BeginInvoke(DispatcherPriority.Normal, new Action(() =>
+    {
+        Thread.Sleep(TimeSpan.FromSeconds(2));
+        this.lblHello.Content = "欢迎你光临WPF的世界,Dispatche 异步方法！！" + DateTime.Now.ToString();
+    }));
+}).Start();
+```
+
+
+***
 ## 一、Dispatcher介绍
 
 微软在WPF引入了Dispatcher，那么这个Dispatcher的主要作用是什么呢？
