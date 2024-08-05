@@ -1,5 +1,10 @@
 # 不同站台的變數設定 configuration
 
+* 依 Key 取值方法
+```
+string setting1 = ConfigurationManager.AppSettings["Setting1"];
+```
+
 ## 1. 新增 appSettings 到 app.config 
 
 首先，打開你的專案中的 app.config 或 web.config 檔案，並確保有以下的 appSettings 節點。
