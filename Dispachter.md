@@ -80,6 +80,45 @@ Normal | 以正常优先级将工作项目调度到 UI 线程。这是调度大�
 **Send** | **以最高优先级将工作项目调度到 UI 线程**。
 
 
+## 四、使用Dispatcher
+
+下面我们来用一个实例，来看看如何正确从一个非 UI 线程中更新一个由UI线程创建的对象。
+
+## 1、错误的更新方式
+
+> 透過新增 Thread 的方式，修改前台 UI 內容
+
+```
+private void ModifyUI()
+{
+    // 模拟一些工作正在进行
+    Thread.Sleep(TimeSpan.FromSeconds(2));
+
+    lblHello.Content = "欢迎你光临WPF的世界,Dispatcher";
+}
+
+private void btnThd_Click(object sender, RoutedEventArgs e)
+{
+    Thread thread = new Thread(ModifyUI);
+    thread.Start();
+}
+
+```
+
+错误截图：
+
+![](https://github.com/daniel-qa/WPF/blob/main/PIC/%E8%AA%BF%E7%94%A8%E7%B7%9A%E7%A8%8B%E7%84%A1%E6%B3%95%E8%A8%AA%E5%95%8F%E6%AD%A4%E5%B0%8D%E8%B1%A1%EF%BC%8C%E5%9B%A0%E7%82%BA%E5%8F%A6%E4%B8%80%E5%80%8B%E7%B7%9A%E7%A8%8B%E6%93%81%E6%9C%89%E8%A9%B2%E5%B0%8D%E8%B1%A1.png?raw=true) 
+
+
+
+ 
+
+2、正确的更新方式，从上例中我们看到了从子线程中直接更新UI线程创建的对象，会报错。应该如何修改呢？我们把上面的代码修改成如下，再来看看会是什么效果。
+
+   
+
+
+ 
 
 
 ***
