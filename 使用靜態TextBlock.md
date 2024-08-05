@@ -18,3 +18,6 @@ namespace HiTeachDetect2
 在這個例子中，我們直接在 HiTeachDetect2 命名空間中定義了一個靜態類 TextBlockManager。
 
 這個類中**包含了一個靜態屬性 MainTextBlock，用來保存 TextBlock 的引用**。
+
+
+然後，**在 MainWindow.xaml.cs 中的建構函式中**，**可以直接設置 TextBlockManager.MainTextBlock 的值，來存儲 mTextBlock **的引用，如下所示：
