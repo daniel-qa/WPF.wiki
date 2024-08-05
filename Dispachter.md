@@ -33,6 +33,55 @@
 
 ![](https://github.com/daniel-qa/WPF/blob/main/PIC/Dispatcher%E7%9A%84%E7%BB%A7%E6%89%BF%E5%85%B3%E7%B3%BB.png?raw=true)
 
+
+## 三、走进Dispatcher
+
+**所有 WPF 应用程序启动时都会加载两个重要的线程：一个用于呈现用户界面，另一个用于管理用户界面。呈现线程是一个在后台运行的隐藏线程**，因此**您通常面对的唯一线程 就是 UI 线程**。
+
+**WPF 要求将其大多数对象与 UI 线程进行关联。这称之为线程关联，意味着要使用一个 WPF 对象，只能在创建它的线程上使用。在其他线程上使用它会导致引发运行时异常。UI 线程的作用是用于接收输入、处理事件、绘制屏幕以及运行应用程序代码。**
+
+**在 WPF 中绝大部分控件都继承自 DispatcherObject，甚至包括 Application**。这些继承自 DispatcherObject 的对象**具有线程关联特征**，也就**意味着只有创建这些对象实例，且包含了 Dispatcher 的线程(通常指默认 UI 线程)才能直接对其进行更新操作**。
+
+* *DispatcherObject 类有两个主要职责：提供对对象所关联的当前 Dispatcher 的访问权限，以及提供方法以检查 (CheckAccess) 和验证 (VerifyAccess) 某个线程是否有权访问对象（派生于 DispatcherObject）**。
+
+* **CheckAccess 与 VerifyAccess 的区别**在于 **CheckAccess 返回一个布尔值，表示当前线程是否可以使用对象**，而 **VerifyAccess 则在线程无权访问对象的情况下引发异常**。通过提供这些基本的功能，所有 WPF 对象都支持对是否可在特定线程（特别是 UI 线程）上使用它们加以确定。如下图。
+
+![](https://github.com/daniel-qa/WPF/blob/main/PIC/DispathcerObject.png?raw=true)
+
+* **在 WPF 中，DispatcherObject 只能通过与它关联的 Dispatcher 进行访问。 例如，后台线程不能更新由 UI 线程创建的 Label的内容**。
+
+**那么如何更新UI线程创建的对象信息呢？Dispatcher提供了两个方法，Invoke和BeginInvoke**，这两个方法还有多个不同参数的重载。**其中 Invoke内部还是调用了 BeginInvoke**，一个典型的BeginInvoke参数如下：
+
+```
+　public DispatcherOperation BeginInvoke(Delegate method, DispatcherPriority priority, params object[] args); 
+```
+
+**Invoke 是同步操作，而 BeginInvoke 是异步操作**。 该**这两个操作将按指定的 DispatcherPriority 添加到 Dispatcher 的队列中**。
+
+**DispatcherPriority定义了很多优先级，可以分为前台优先级和后台优先级**，其中前台包括 Loaded~Send，后台包括 Background ~ Input。剩下的几个优先级除了Invalid和Inactive都属于空闲优先级。
+
+**这个前台优先级和后台优先级的分界线是以Input来区分的**，这里的 **Input**指的是**键盘输入和鼠标移动、点击**等等。
+
+DispatchPriority 优先级别
+
+优先级 | 说明
+--- | ---
+Invalid | 这是一个无效的优先级。
+Inactive | 工作项目已排队但未处理。
+SystemIdle | 仅当系统空闲时才将工作项目调度到 UI 线程。这是实际得到处理的项目的最低优先级。
+ApplicationIdle | 仅当应用程序本身空闲时才将工作项目调度到 UI 线程。
+ContextIdle | 仅在优先级更高的工作项目得到处理后才将工作项目调度到 UI 线程。
+Background | 在所有布局、呈现和输入项目都得到处理后才将工作项目调度到 UI 线程。
+Input | 以与用户输入相同的优先级将工作项目调度到 UI 线程。
+Loaded | 在所有布局和呈现都完成后才将工作项目调度到 UI 线程。
+Render | 以与呈现引擎相同的优先级将工作项目调度到 UI 线程。
+DataBind | 以与数据绑定相同的优先级将工作项目调度到 UI 线程。
+Normal | 以正常优先级将工作项目调度到 UI 线程。这是调度大多数应用程序工作项目时的优先级。
+Send | 以最高优先级将工作项目调度到 UI 线程。
+
+
+
+
 ***
 
 * Ex
