@@ -58,7 +58,7 @@
 
 **Invoke 是同步操作，而 BeginInvoke 是异步操作**。 该**这两个操作将按指定的 DispatcherPriority 添加到 Dispatcher 的队列中**。
 
-**DispatcherPriority定义了很多优先级，可以分为前台优先级和后台优先级**，其中前台包括 Loaded~Send，后台包括 Background ~ Input。剩下的几个优先级除了Invalid和Inactive都属于空闲优先级。
+**DispatcherPriority定义了很多优先级，可以分为前台优先级和后台优先级**，其中**前台包括 Loaded ~ Send**，**后台包括 Background ~ Input**。剩下的几个优先级除了**Invalid 和 Inactive都属于空闲优先级**。
 
 **这个前台优先级和后台优先级的分界线是以Input来区分的**，这里的 **Input**指的是**键盘输入和鼠标移动、点击**等等。
 
