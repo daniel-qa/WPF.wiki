@@ -22,6 +22,9 @@ namespace HiTeachDetect2
 
 然後，**在 MainWindow.xaml.cs 中的建構函式中**，可以直接**設置 TextBlockManager.MainTextBlock 的值，來存儲 mTextBlock 的引用**，如下所示：
 
+
+> 資料綁定
+
 ```
 using System.Windows;
 
