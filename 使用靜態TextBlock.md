@@ -1,6 +1,28 @@
 # 使用靜態TextBlock
 
 
+* 在 MainWindow.xaml 中的 TextBlock 標籤中設置了 x:Name,
+
+只要通過 TextBlockManager.MainTextBlock 屬性就可以訪問和修改 mTextBlock 的內容了。
+
+```
+<!-- MainWindow.xaml -->
+<Window x:Class="HiTeachDetect2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HiTeachDetect2"
+        mc:Ignorable="d"
+        Title="HiTeachDetect" Height="450" Width="800">
+    <Grid>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="66,75,0,0" VerticalAlignment="Top" Height="33" Width="59" Click="Button_Click"/>
+        <TextBlock x:Name="mTextBlock" HorizontalAlignment="Left" Margin="543,35,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Height="182" Width="143"/>
+    </Grid>
+</Window>
+```
+
+
 以下是如何在同一個檔案中**定義靜態類 TextBlockManager** 來保存 TextBlock 的引用：
 
 ```
