@@ -14,9 +14,12 @@
      仍然调用了传统的创建窗口类，创建窗口，建立消息泵等操作**。Dispatcher本身是一个单例模式，构造函数私有，
     暴露了一个静态的 CurrentDispatcher方法 用于获得当前线程的Dispatcher。
 
-对于线程来说，它对Dispatcher是一无所知的，**Dispatcher内部维护了一个静态的 List<Dispatcher> _dispatchers**, 每当使用 **CurrentDispatcher**方法时，它会在这个**_dispatchers中遍历**，**如果没有找到，则创建一个新的Dispatcher对象**，加入到_dispatchers中去。
+对于线程来说，它对Dispatcher是一无所知的，**Dispatcher内部维护了一个静态的 List<Dispatcher> _dispatchers**, 
+每当使用 **CurrentDispatcher**方法时，它会在这个**_dispatchers中遍历**，
+**如果没有找到，则创建一个新的Dispatcher对象**，加入到_dispatchers中去。
 
-**Dispatcher 内部维护了一个 Thread的属性，创建 Dispatcher 时会把当前线程赋值给这个 Thread的属性**，下次遍历查找的时候就使用这个字段来匹配是否在 _dispatchers 中已经保存了当前线程的 Dispatcher。
+**Dispatcher 内部维护了一个 Thread的属性，创建 Dispatcher 时会把当前线程赋值给这个 Thread的属性**，
+下次遍历查找的时候就使用这个字段来匹配是否在 _dispatchers 中已经保存了当前线程的 Dispatcher。
 
 ## 二、Dispatcher的继承关系
 
