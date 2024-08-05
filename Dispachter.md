@@ -135,7 +135,7 @@ this.Dispatcher.Invoke(DispatcherPriority priority, Delegate method, params obje
 
 1 **DispatcherPriority.Normal**：**指定了调度的优先级**，这里使用了正常优先级，**表示这个更新操作在其他正常的 UI 操作之后执行**。
 
-2 **(ThreadStart)delegate()**：**这是一个委托，用于指定在 UI 线程上执行的代码块**。在这个例子中，使用了匿名方法（anonymous method）作为委托，用来更新 lblHello 的 Content 属性。
+2 **(ThreadStart)delegate()**：**这是一个委托，用于指定在 UI 线程上执行的代码块**。**在这个例子中，使用了匿名方法（anonymous method）作为委托，用来更新 lblHello 的 Content 属性**。
 
 **匿名方法的主要优点是它允许我们在需要时内联定义简单的方法体，而不必为其定义命名和单独编写**。这种特性在需要传递短小代码块或者仅在一个地方使用的情况下特别方便，避免了定义额外的方法。
 
