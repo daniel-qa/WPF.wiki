@@ -139,6 +139,25 @@ this.Dispatcher.Invoke(DispatcherPriority priority, Delegate method, params obje
 
 **匿名方法的主要优点是它允许我们在需要时内联定义简单的方法体，而不必为其定义命名和单独编写**。这种特性在需要传递短小代码块或者仅在一个地方使用的情况下特别方便，避免了定义额外的方法。
 
+
+* **Dispatcher 类也提供了BeginInvoke方法，我们也可以使用如下代码，来完成对Lable的Content的更新**。
+
+```
+private void btnAppBeginInvoke_Click(object sender, RoutedEventArgs e)
+{
+    new Thread(() =>
+    {
+        Application.Current.Dispatcher.BeginInvoke(DispatcherPriority.Normal, new Action(() =>
+        {
+            Thread.Sleep(TimeSpan.FromSeconds(2));
+            this.lblHello.Content = "欢迎你光临WPF的世界,Dispatche 异步方法！！" + DateTime.Now.ToString();
+        }));
+    }).Start();
+}
+```
+
+
+
 ***
 
 * Ex
