@@ -129,6 +129,9 @@ private void ModifyUI()
 
 
 * **this.Dispatcher.Invoke 方法接受两个参数**：
+```
+this.Dispatcher.Invoke(DispatcherPriority priority, Delegate method, params object[] args);
+```
 
 1 **DispatcherPriority.Normal**：**指定了调度的优先级**，这里使用了正常优先级，**表示这个更新操作在其他正常的 UI 操作之后执行**。
 
