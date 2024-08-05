@@ -1,7 +1,12 @@
 # ListBox
 
-```
+* 自動換行 
 
+TextWrapping
+
+```
+TextBox 元件。設置 IsReadOnly="True" 屬性會使得 TextBox 只讀，TextWrapping="Wrap" 屬性會自動換行文本內容。
+``
 
 ## [LixtBox 使用 KeyDown 事件實現拷貝功能](https://github.com/daniel-qa/WPF/wiki/LixtBox-%E4%BD%BF%E7%94%A8-KeyDown-%E4%BA%8B%E4%BB%B6%E5%AF%A6%E7%8F%BE%E6%8B%B7%E8%B2%9D%E5%8A%9F%E8%83%BD)
 
