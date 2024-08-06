@@ -56,3 +56,23 @@ namespace WpfApp
     }
 }
 ```
+
+***
+* json 的語法
+
+```
+string jsonString = @"{
+  ""company"": {
+    ""name"": ""Tech Innovations Inc."",
+    ""employees"": [
+      { ""id"": 1, ""name"": ""Alice Johnson"" },
+      { ""id"": 2, ""name"": ""Bob Smith"" }
+    ]
+  },
+  ""clients"": [
+    { ""id"": ""c1"", ""name"": ""Global Tech Solutions"" }
+  ],
+  ""meta"": { ""created"": ""2024-08-01T12:00:00Z"" }
+}";
+```
+
