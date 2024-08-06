@@ -24,6 +24,16 @@
 </Window>
 ```
 
+* 參數說明
+```
+VerticalAlignment 和 HorizontalAlignment：設置為 Stretch 以使 TextBox 填滿父容器 Grid 的可用空間。
+Margin：設置為 10，在 TextBox 的四周添加外邊距。
+AcceptsReturn：設置為 True，允許多行顯示。這對於顯示多行 JSON 字串很重要。
+TextWrapping：設置為 Wrap，使文本自動換行，以便在顯示長 JSON 字串時不會水平滾動。
+IsReadOnly：設置為 True，以防止用戶編輯 TextBox 內容。
+```
+
+
 * MainWindow.xaml.cs
 
 ```
