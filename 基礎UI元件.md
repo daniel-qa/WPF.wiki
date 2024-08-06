@@ -11,4 +11,4 @@
 
 ## [BeginInvoke 的操作](https://github.com/daniel-qa/WPF/wiki/BeginInvoke-%E7%9A%84%E6%93%8D%E4%BD%9C)
 
-- [ThreeView](https://github.com/daniel-qa/WPF/wiki/ThreeView)
+[ThreeView](https://github.com/daniel-qa/WPF/wiki/ThreeView)
