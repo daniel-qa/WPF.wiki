@@ -62,6 +62,8 @@ namespace WpfApp
 
 ```
  @"{ 中間json字串, key,value要用雙引號包起 }
+
+字串和數字   ""id"": 1,
 ```
 
 ```
