@@ -61,6 +61,10 @@ namespace WpfApp
 * json 的語法
 
 ```
+ @"{ 中間json字串, key,value要用雙引號包起 }
+```
+
+```
 string jsonString = @"{
   ""company"": {
     ""name"": ""Tech Innovations Inc."",
