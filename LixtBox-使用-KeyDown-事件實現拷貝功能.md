@@ -20,6 +20,12 @@
 </ListBox>
 ```
 
+* 說明 TextBlock Text="{Binding}"
+
+``` 
+<TextBlock Text="{Binding}" />：這是資料模板中的內容，它使用 {Binding} 來將每個 ListBoxItem 的內容直接綁定到 TextBlock 的 Text 屬性。這樣做會將 ListBoxItem 的內容顯示為其 ToString() 方法的結果。	  
+```
+
 在這個示例中，我們設置了 ListBox 的 KeyDown 事件為 MyListBox_KeyDown。
 
 接下來是事件處理器的程式碼：
