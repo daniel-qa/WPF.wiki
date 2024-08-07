@@ -1,6 +1,8 @@
 # 剪貼簿 Clipboard
 
-把文字丟入 Clipboard.SetText 中
+* 主要操作:
+
+把文字丟入 **Clipboard.SetText** 中
 
 ```
 Clipboard.SetText(selectedText);
