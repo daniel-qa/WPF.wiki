@@ -1,6 +1,42 @@
 # 使用靜態TextBlock
 
 
+## 1 .先定義 TextBlockManager 的 Class
+
+```
+ // 儲存 Text 元件變數
+ public static class TextBlockManager
+ {
+     public static ListBox MainListBox { get; set; }
+     public static TextBox MainTextBox { get; set; }
+     public static Label StationName { get; set; }
+ }
+```
+要什麼 UI 元件，就定義什麼( ex TextBox,Label )
+
+## 2 . 在一開始時，將 TextBlockManager 與 UI 元件綁定
+
+```
+        TextBlockManager.MainListBox = msg_lstbox;
+
+	TextBlockManager.MainTextBox = msg_textbox;
+
+	TextBlockManager.StationName = StationInfoLabel;
+```
+
+
+## 3 . 透過 TextBlockManager 的變數，設定 UI 內容
+
+```
+ TextBlockManager.MainListBox.Items.Clear();
+
+ TextBlockManager.MainTextBox.Text = "Hello";
+```
+
+
+
+***
+
 * 在 MainWindow.xaml 中的 TextBlock 標籤中設置了 x:Name,
 
 只要通過 TextBlockManager.MainTextBlock 屬性就可以訪問和修改 mTextBlock 的內容了。
