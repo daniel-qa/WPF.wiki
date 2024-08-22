@@ -17,11 +17,11 @@
 ## 2 . 在一開始時，將 TextBlockManager 與 UI 元件綁定
 
 ```
-        TextBlockManager.MainListBox = msg_lstbox;
+TextBlockManager.MainListBox = msg_lstbox;
 
-	TextBlockManager.MainTextBox = msg_textbox;
+TextBlockManager.MainTextBox = msg_textbox;
 
-	TextBlockManager.StationName = StationInfoLabel;
+TextBlockManager.StationName = StationInfoLabel;
 ```
 
 
