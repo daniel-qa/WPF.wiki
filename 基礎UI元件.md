@@ -1,5 +1,7 @@
 # 基礎UI元件
 
+## [使用靜態TextBlock](https://github.com/daniel-qa/WPF/wiki/%E4%BD%BF%E7%94%A8%E9%9D%9C%E6%85%8BTextBlock)
+
 ## [TextBox](https://github.com/daniel-qa/WPF/wiki/TextBox)
 
 ## [ListView](https://github.com/daniel-qa/WPF/wiki/ListView)
