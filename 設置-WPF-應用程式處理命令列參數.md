@@ -4,6 +4,8 @@
 
 在 WPF 應用程式的 **App.xaml.cs 中，重寫 OnStartup 方法來處理命令列參數**。
 
+> 如果在檔案中找不到這個方法，可以手動添加它
+
 ```
 public partial class App : Application
 {
