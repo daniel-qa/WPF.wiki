@@ -2,7 +2,7 @@
 
 ## 1 設置 WPF 應用程式處理命令列參數：
 
-在 WPF 應用程式的 App.xaml.cs 中，重寫 OnStartup 方法來處理命令列參數。
+在 WPF 應用程式的 **App.xaml.cs 中，重寫 OnStartup 方法來處理命令列參數**。
 
 ```
 public partial class App : Application
