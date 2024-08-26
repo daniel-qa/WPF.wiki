@@ -50,3 +50,6 @@ Grid 基本上就像是棋盤，設定 Column ,Row
 ```
 
 ![](https://github.com/daniel-qa/WPF/blob/main/PIC/GridDefine.png?raw=true)
+
+
+Grid.ColumnSpan="11" ，代表是橫跨幾個 Columum
