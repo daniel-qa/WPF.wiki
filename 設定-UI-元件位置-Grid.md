@@ -1,1 +1,38 @@
 # 設定 UI 元件位置 Grid
+
+
+Auto 代表自動填充
+
+* 代表填滿剩餘空間，通常應用在彈性佈局中
+
+```
+第一列的寬度是第二列的寬度的二倍（Width="2*"）。
+第二列的寬度是第三列的寬度的三倍（Width="3*"）。
+第三列的寬度是一個星號（*），代表它會填充剩餘的空間。
+這樣的設置允許你在 Grid 中使用彈性佈局，根據需要調整列的寬度比例，以便更好地適應不同的 UI 設計需求。
+```
+* 範例
+
+```
+<Grid>
+    <Grid.RowDefinitions>
+        <RowDefinition Height="Auto"/>
+        <RowDefinition Height="*"/>
+    </Grid.RowDefinitions>
+
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="2*"/>
+        <ColumnDefinition Width="3*"/>
+        <ColumnDefinition Width="*"/>
+    </Grid.ColumnDefinitions>
+
+    <!-- 在第一行第一列放置一個按鈕 -->
+    <Button Grid.Row="0" Grid.Column="0" Content="Button 1"/>
+
+    <!-- 在第二行第二列放置一個按鈕 -->
+    <Button Grid.Row="1" Grid.Column="1" Content="Button 2"/>
+
+    <!-- 在第二行第三列放置一個按鈕 -->
+    <Button Grid.Row="1" Grid.Column="2" Content="Button 3"/>
+</Grid>
+```
