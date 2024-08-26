@@ -8,7 +8,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpColumnDefinition"
         mc:Ignorable="d"
-        Title="HiTeach 檢測工具" Height="640" Width="1164">
+        Title="HiTeach 檢測工具" Height="670" Width="1164">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="13"/>
@@ -80,9 +80,10 @@
         <Button x:Name="getQRCode" Grid.Row="12" Grid.Column="1" Content="取得QRCode" HorizontalAlignment="Center" Height="52" Width="150" Click="getQRCode_Click"/>
         <Button x:Name="getBBAuth" Grid.Row="14" Grid.Column="1" Content="取得BB授權" HorizontalAlignment="Center" Height="52" Width="150" Click="getBBAuth_Click"/>
         <Button x:Name="changStationBtn" Grid.Row="18" Grid.Column="1" Content="國際站" HorizontalAlignment="Center" Height="48" Width="83" Click="changStationBtn_Click" Margin="15"/>
-        <Button x:Name="oneClickCheckBtn" Grid.Row="18" Grid.Column="3" Content="一鍵檢測" HorizontalAlignment="Left" Height="52" Width="150" Click="oneClickCheckBtn_Click"/>
+        <Button x:Name="oneClickCheckBtn" Grid.Row="18" Grid.Column="3" Content="一鍵檢測" HorizontalAlignment="Left" Height="52" VerticalAlignment="Top" Width="150" Click="oneClickCheckBtn_Click"/>
+        <Image x:Name="profileImg" Grid.Row="18" Grid.Column="3" HorizontalAlignment="Right" Height="100"  VerticalAlignment="Top" Width="100" Source="/蘋果.jpg" />
 
-        <ListBox x:Name="msg_lstbox" Grid.Row="2" Grid.Column="3" Grid.RowSpan="11" d:ItemsSource="{d:SampleData ItemCount=5}"/>
+        <ListBox x:Name="msg_lstbox" Grid.Row="2" Grid.Column="3" Grid.RowSpan="13" d:ItemsSource="{d:SampleData ItemCount=5}"/>
 
         <!-- TextBox 填滿 Column -->
         <TextBox x:Name="msg_textbox" Grid.Row="1" Grid.Column="5" Grid.RowSpan="18" Margin="0,13,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Grid.ColumnSpan="1" Height="494"/>
