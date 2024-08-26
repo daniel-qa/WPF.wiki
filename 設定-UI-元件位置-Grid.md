@@ -37,3 +37,5 @@ Auto 代表自動填充
     <Button Grid.Row="1" Grid.Column="2" Content="Button 3"/>
 </Grid>
 ```
+
+![](https://github.com/daniel-qa/WPF/blob/main/PIC/GridDefine.png?raw=true)
