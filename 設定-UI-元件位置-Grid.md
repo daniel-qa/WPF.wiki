@@ -5,7 +5,7 @@ Grid 基本上就像是棋盤，設定 Column ,Row
 
 ![](https://github.com/daniel-qa/WPF/blob/main/PIC/GridDefineSample.png?raw=true)
 
-**Auto** 代表自動填充
+**Auto** 代表會自動適應其內容的寬度，或高直到足夠容納內容的大小。
 
 **\*** 代表填滿剩餘空間，通常應用在彈性佈局中
 
