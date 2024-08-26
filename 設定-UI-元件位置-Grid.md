@@ -52,6 +52,8 @@ Grid 基本上就像是棋盤，設定 Column ,Row
 ![](https://github.com/daniel-qa/WPF/blob/main/PIC/GridDefine.png?raw=true)
 
 
+* **Grid.ColumnSpan**
+
 Grid.ColumnSpan="11" ，代表是橫跨幾個 Columum
 
 沒有直接指定 Grid.Column 屬性。根據 WPF 的行為，如果未指定 Grid.Column 屬性，則控件將放置在 Grid 中的第一個列 (Column 0)。
