@@ -1,5 +1,6 @@
 # 設定 UI 元件位置 Grid
 
+Grid 基本上就像是棋盤，設定 Column ,Row
 
 Auto 代表自動填充
 
