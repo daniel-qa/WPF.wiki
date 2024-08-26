@@ -59,3 +59,14 @@ Grid.ColumnSpan="11" ，代表是橫跨幾個 Columum
 沒有直接指定 Grid.Column 屬性。根據 WPF 的行為，如果未指定 Grid.Column 屬性，則控件將放置在 Grid 中的第一個列 (Column 0)。
 
 因此，即使 Grid.ColumnSpan="11" 將此按鈕橫跨 11 個列，它仍然是位於第一個列 (Column 0)。
+
+
+* **Margin**
+
+如果你只設定了一個值給 Margin 屬性，比如 Margin="5"，這個值將應用於控件的所有四個邊界，即左、上、右、下的邊界間距均為 5 像素。
+
+例如，假設你有一個 Button 控件：
+
+```
+<Button Content="Button" Margin="5"/>
+```
