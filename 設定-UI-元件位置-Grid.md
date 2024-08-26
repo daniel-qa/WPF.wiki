@@ -1,5 +1,7 @@
 # 設定 UI 元件位置 Grid
 
+* [Grid 設定範例](https://github.com/daniel-qa/WPF/wiki/Grid-%E8%A8%AD%E5%AE%9A%E7%AF%84%E4%BE%8B)
+
 Grid 基本上就像是棋盤，設定 Column ,Row
 
 
