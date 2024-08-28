@@ -8,20 +8,7 @@
 
 ## 1. 使用 Loaded 事件進行延遲和關閉
 
-### a. 在 MainWindow.xaml 中設置 UI
-
-```
-<Window x:Class="YourNamespace.MainWindow"
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="MainWindow" Height="350" Width="525">
-    <Grid>
-        <!-- UI 元素，如果有需要可以添加 -->
-    </Grid>
-</Window>
-```
-
-### b. 在 MainWindow.xaml.cs 中實現 Loaded 事件處理程序
+### a. 在 MainWindow.xaml.cs 中實現 Loaded 事件處理程序
 
 ```
 using System;
