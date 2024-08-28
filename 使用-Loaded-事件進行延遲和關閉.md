@@ -1,5 +1,32 @@
 # 使用 Loaded 事件進行延遲和關閉
 
+在Windows 剛開始載入時， 註冊 Loaded 事件，並在事件處理程序中調用異步方法
+
+```
+public MainWindow()
+{
+	InitializeComponent();
+
+	// 註冊 Loaded 事件，並在事件處理程序中調用異步方法
+	this.Loaded += async (sender, e) => await OnLoadedAsync();
+}
+
+private async Task OnLoadedAsync()
+{
+	// 記錄操作到文件
+	MyLib.ConsolLogToFile("窗口加載完成，準備關閉 WPF 程序");
+
+	// 延遲 5 秒鐘
+	await Task.Delay(5000);
+
+	// 關閉 WPF 應用程序
+	Application.Current.Shutdown();
+}
+```
+
+
+***
+
 在 WPF 中，你可以**在窗口的 Loaded 事件處理程序中註冊一個異步方法來執行延遲和關閉應用程序的操作**。
 
 **這樣可以在窗口完全加載後開始執行異步操作，而不會阻塞 UI 線程**。
