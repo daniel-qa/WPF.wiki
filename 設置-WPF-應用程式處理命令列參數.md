@@ -21,7 +21,12 @@ public partial class App : Application
 }
 ```
 
+***
 
+* 關閉目前 WPF 程序
+```
+Application.Current.Shutdown();
+```
 
 
 ***
