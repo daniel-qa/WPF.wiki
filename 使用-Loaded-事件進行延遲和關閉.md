@@ -1,6 +1,6 @@
 # 使用 Loaded 事件進行延遲和關閉
 
-在Windows 剛開始載入時， 註冊 Loaded 事件，並在事件處理程序中調用異步方法
+在Windows 剛開始載入時， 註冊 Loaded 事件，並在event proc 中調用異步方法
 
 ```
 public MainWindow()
