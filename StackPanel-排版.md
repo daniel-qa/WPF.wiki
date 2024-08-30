@@ -66,3 +66,29 @@ HorizontalAlignment 和 VerticalAlignment：控制 StackPanel 本身在其父容
 
 Margin 和 Padding：控制子元素與 StackPanel 邊緣之間的距離。
 
+
+* **完整例子**
+
+
+假設你有一個 LoginWindow，希望使用 StackPanel 垂直排列帳號、密碼輸入框和按鈕：
+
+```
+<Window x:Class="YourNamespace.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="LoginWindow" Height="200" Width="300">
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBox x:Name="UsernameTextBox" Width="200" Margin="10" PlaceholderText="Username"/>
+            <PasswordBox x:Name="PasswordBox" Width="200" Margin="10" PlaceholderText="Password"/>
+            <Button Content="Save" Width="100" Margin="10" Click="SaveButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
+```
+
+* 注意事項
+
+性能考量：StackPanel 適用於需要簡單排列的情境。如果你的佈局需要更複雜的控制，考慮使用其他佈局容器如 **Grid 或 WrapPanel**。
+
+自動調整：StackPanel 不會自動調整子元素的大小或位置，這意味著如果子元素超出了 StackPanel 的邊界，可能會導致顯示問題。你可以使用 ScrollViewer 來解決這個問題，或考慮使用更複雜的佈局策略。
