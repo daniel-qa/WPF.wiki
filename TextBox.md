@@ -33,6 +33,10 @@ TextWrapping：設置為 Wrap，使文本自動換行，以便在顯示長 JSON 
 IsReadOnly：設置為 True，以防止用戶編輯 TextBox 內容。
 ```
 
+```
+TextAlignment: 控制文本在 TextBox 中的水平對齊方式。當設為 Center 時，文本會在水平方向上居中。
+VerticalContentAlignment: 控制文本在 TextBox 中的垂直對齊方式。當設為 Center 時，文本會在垂直方向上居中。
+```
 
 * MainWindow.xaml.cs
 
