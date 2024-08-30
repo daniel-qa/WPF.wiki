@@ -34,7 +34,7 @@
 </Window>
 ```
 
-在這個例子中，StackPanel 的 Orientation 屬性設為 Vertical，所以 TextBox、PasswordBox 和 Button 會在垂直方向上排列。
+在這個例子中，StackPanel 的 Orientation 屬性設為 Vertical，所以 **TextBox、PasswordBox 和 Button 會在垂直方向上排列**。
 
 
 * **水平排列的 StackPanel**
