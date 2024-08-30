@@ -36,3 +36,25 @@
 
 在這個例子中，StackPanel 的 Orientation 屬性設為 Vertical，所以 TextBox、PasswordBox 和 Button 會在垂直方向上排列。
 
+
+* **水平排列的 StackPanel**
+
+這是一個包含水平排列的 StackPanel 的簡單示例：
+
+```
+<Window x:Class="YourNamespace.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="350" Width="525">
+    <Grid>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBox Width="100" Margin="10" PlaceholderText="First Name"/>
+            <TextBox Width="100" Margin="10" PlaceholderText="Last Name"/>
+            <Button Content="Submit" Width="100" Margin="10"/>
+        </StackPanel>
+    </Grid>
+</Window>
+```
+
+在這個例子中，StackPanel 的 Orientation 屬性設為 Horizontal，所以 **TextBox 和 Button 會在水平方向上排列**。
+
