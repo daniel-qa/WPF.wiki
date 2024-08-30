@@ -6,13 +6,6 @@
 
 ## [StackPanel 排版](https://github.com/daniel-qa/WPF/wiki/StackPanel-%E6%8E%92%E7%89%88)
 
-使用 StackPanel 的基本步驟
-1. 定義 StackPanel 的佈局方向
-垂直排列（預設值）：Orientation="Vertical"
-水平排列：Orientation="Horizontal"
-2. 在 StackPanel 中添加子元素
-子元素會根據 StackPanel 的方向一個接一個地排列。]
-
 ## [設定 UI 元件位置 Grid](https://github.com/daniel-qa/WPF/wiki/%E8%A8%AD%E5%AE%9A-UI-%E5%85%83%E4%BB%B6%E4%BD%8D%E7%BD%AE-Grid)
 
 ## [使用靜態TextBlock](https://github.com/daniel-qa/WPF/wiki/%E4%BD%BF%E7%94%A8%E9%9D%9C%E6%85%8BTextBlock)
