@@ -12,3 +12,24 @@
 **ItemWidth 和 ItemHeight**：設置子元素的寬度和高度（如果**設定了，子元素會根據這些尺寸自動換行**）。
 
 **HorizontalAlignment 和 VerticalAlignment**：控制 WrapPanel 在其父容器中的對齊方式。
+
+## 基本範例
+
+* **水平排列的 WrapPanel**
+
+```
+<Window x:Class="YourNamespace.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="350" Width="525">
+    <Grid>
+        <WrapPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Content="Button 1" Width="100" Height="50" Margin="5"/>
+            <Button Content="Button 2" Width="100" Height="50" Margin="5"/>
+            <Button Content="Button 3" Width="100" Height="50" Margin="5"/>
+            <Button Content="Button 4" Width="100" Height="50" Margin="5"/>
+            <Button Content="Button 5" Width="100" Height="50" Margin="5"/>
+        </WrapPanel>
+    </Grid>
+</Window>
+```
