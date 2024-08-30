@@ -58,3 +58,11 @@
 
 在這個例子中，StackPanel 的 Orientation 屬性設為 Horizontal，所以 **TextBox 和 Button 會在水平方向上排列**。
 
+* **配置 StackPanel**
+
+Orientation：設定子元素的排列方向（Vertical 或 Horizontal）。
+
+HorizontalAlignment 和 VerticalAlignment：控制 StackPanel 本身在其父容器中的對齊方式。
+
+Margin 和 Padding：控制子元素與 StackPanel 邊緣之間的距離。
+
