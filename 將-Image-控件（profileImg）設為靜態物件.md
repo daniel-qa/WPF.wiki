@@ -1,0 +1,1 @@
+# 將 Image 控件（profileImg）設為靜態物件
