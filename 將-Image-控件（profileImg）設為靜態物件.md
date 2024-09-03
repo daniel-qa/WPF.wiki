@@ -66,13 +66,13 @@ namespace HiTeachDetect2
 }
 ```
 
-說明
+* **說明**
 
-靜態字段：StaticProfileImg 是一個靜態字段，用來存儲 Image 控件的引用。這樣您可以在靜態上下文中使用這個控件。
+**靜態字段**：StaticProfileImg 是一個靜態字段，**用來存儲 Image 控件的引用**。這樣您**可以在靜態上下文中使用這個控件**。
 
-初始化靜態控件：在 MainWindow 的構造函數中，將 profileImg 控件分配給靜態字段 StaticProfileImg。這樣 StaticProfileImg 就引用了 XAML 中定義的 Image 控件。
+**初始化靜態控件**：在 MainWindow 的構造函數中，**將 profileImg 控件分配給靜態字段 StaticProfileImg**。**這樣 StaticProfileImg 就引用了 XAML 中定義的 Image 控件**。
 
-靜態控件的使用：在靜態方法或其他地方，您可以通過 MainWindow.StaticProfileImg 來訪問這個靜態控件：
+**靜態控件的使用**：**在靜態方法或其他地方，您可以通過 MainWindow.StaticProfileImg 來訪問這個靜態控件**：
 
 ```
 public static void UpdateImageStatic()
@@ -90,7 +90,8 @@ public static void UpdateImageStatic()
 }
 ```
 
-注意事項
+* **注意事項**
 
-靜態成員的作用域：靜態成員在所有 MainWindow 的實例之間共享，因此在使用靜態控件時需要小心，以避免意外修改或數據競爭問題。
-控件的生命週期：靜態控件可能會在應用程序的整個生命週期中存在，請確保這種使用方式符合您的設計需求。
+**靜態成員的作用域**：**靜態成員在所有 MainWindow 的實例之間共享，因此在使用靜態控件時需要小心，以避免意外修改或數據競爭問題**。
+
+**控件的生命週期**：**靜態控件可能會在應用程序的整個生命週期中存在**，請確保這種使用方式符合您的設計需求。
