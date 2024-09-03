@@ -27,7 +27,7 @@
 
 ## 步驟 2: 在代碼後置文件中設置靜態控件
 
-在 MainWindow.xaml.cs 中，您可以創建一個靜態字段來存儲 Image 控件的引用：
+**在 MainWindow.xaml.cs 中，您可以創建一個靜態字段來存儲 Image 控件的引用**：
 
 ```
 using System.Windows;
