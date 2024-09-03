@@ -35,6 +35,19 @@ public partial class App : Application
 
 ***
 
-**Main 方法**：在 WPF 啟動前，可以決定啟動 UI 還是執行控制台模式
+* **Main 方法**：在 WPF 啟動前，可以決定啟動 UI 還是執行控制台模式
 
-**OnStartup** ，是**在 WPF 應用啟動後**，進行初始化工作或根據參數配置應用程序的初始狀態
+* **OnStartup** ，是**在 WPF 應用啟動後**，進行初始化工作或根據參數配置應用程序的初始狀態
+
+* **[STAThread]** 是 C# 中的一個屬性，用來**指定一個方法運行在單一線程公用單元（Single Threaded Apartment，簡稱 STA）中**。
+
+* **線程模型**：
+
+**COM 技術分為兩種線程模型：STA 和 MTA（Multi-Threaded Apartment）**。
+
+**STA 模型適用於那些需要在單一線程中處理的 COM 元件**，而 **MTA 模型適用於可以在多線程中處理的元件**。
+
+WPF 使用 STA 模型是因為它需要確保 UI 操作在單一線程（即 UI 線程）上進行，以避免多線程引起的競爭條件和其他問題。
+如何使用 [STAThread]
+
+在 WPF 應用程序中，會在 Main 方法上使用 **[STAThread]** 屬性。**這告訴 CLR（Common Language Runtime，公共語言執行庫）在啟動應用程序時創建一個 STA 線程來運行該方法**。
