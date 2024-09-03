@@ -47,7 +47,8 @@ public partial class App : Application
 
 **STA 模型適用於那些需要在單一線程中處理的 COM 元件**，而 **MTA 模型適用於可以在多線程中處理的元件**。
 
-WPF 使用 STA 模型是因為它需要確保 UI 操作在單一線程（即 UI 線程）上進行，以避免多線程引起的競爭條件和其他問題。
-如何使用 [STAThread]
+**WPF 使用 STA 模型是因為它需要確保 UI 操作在單一線程（即 UI 線程）上進行，以避免多線程引起的競爭條件和其他問題**。
+
+**使用 [STAThread]**
 
 在 WPF 應用程序中，會在 Main 方法上使用 **[STAThread]** 屬性。**這告訴 CLR（Common Language Runtime，公共語言執行庫）在啟動應用程序時創建一個 STA 線程來運行該方法**。
