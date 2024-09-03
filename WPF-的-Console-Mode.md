@@ -31,3 +31,10 @@ public partial class App : Application
 }
 ```
 修改專案設置： 在專案設置中，將啟動對象設置為 App 類的 Main 方法。這樣可以確保應用程序會使用您在 Main 方法中定義的啟動邏輯。
+
+
+***
+
+**Main 方法**：在 WPF 啟動前，可以決定啟動 UI 還是執行控制台模式
+
+**OnStartup** ，是在 WPF 應用啟動後，進行初始化工作或根據參數配置應用程序的初始狀態
