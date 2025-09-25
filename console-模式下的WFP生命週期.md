@@ -1,4 +1,6 @@
 
+**ShutdownMode.OnExplicitShutdown** 是您在 WPF 應用程式中執行長時間、非 UI 相關或無視窗任務時，**強制應用程式保持開啟直到任務完成的正確方法。**
+
 ### ShutdownMode:
 
 **ShutdownMode** 是一個定義在 **System.Windows.Application** 類別中的屬性，它**決定了 WPF 應用程式何時會自動終止執行**。它有三種可能的值，而 OnExplicitShutdown 是其中之一。
