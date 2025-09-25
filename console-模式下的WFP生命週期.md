@@ -1,6 +1,8 @@
 
 * **步驟一**：在 App.xaml.cs 中控制應用程式生命週期 (必須)
 
+在 App.xaml.cs 的 OnStartup 方法中，檢查參數並設定 ShutdownMode。這會確保 WPF 在啟動時就知道必須手動關閉。
+
 
 ***
 
