@@ -1,4 +1,13 @@
 
-* **ShutdownMode** 是一個定義在 **System.Windows.Application** 類別中的屬性，它**決定了 WPF 應用程式何時會自動終止執行**。它有三種可能的值，而 OnExplicitShutdown 是其中之一。
+### ShutdownMode:
+
+**ShutdownMode** 是一個定義在 **System.Windows.Application** 類別中的屬性，它**決定了 WPF 應用程式何時會自動終止執行**。它有三種可能的值，而 OnExplicitShutdown 是其中之一。
 
 
+* **WPF 應用程式 `ShutdownMode` 屬性說明**
+
+| 屬性值 | 中文名稱 | 作用機制 (WPF 應用程式終止的條件) |
+| :--- | :--- | :--- |
+| **`OnExplicitShutdown`** | 明確關閉 | 應用程式**永遠不會**自動終止。它會保持執行，直到您在程式碼中**手動**呼叫 `Application.Current.Shutdown()` 方法為止。 |
+| `OnLastWindowClose` | 最後一個視窗關閉時 | 這是**預設值**。當應用程式中所有已開啟的 `Window` 物件都被關閉時，應用程式會自動終止。 |
+| `OnMainWindowClose` | 主視窗關閉時 | 當由 `Application.MainWindow` 屬性指定的主視窗被關閉時，應用程式會自動終止。 |
