@@ -1,4 +1,9 @@
 
+* **步驟一**：在 App.xaml.cs 中控制應用程式生命週期 (必須)
+
+
+***
+
 **ShutdownMode.OnExplicitShutdown** 是您在 WPF 應用程式中執行長時間、非 UI 相關或無視窗任務時，**強制應用程式保持開啟直到任務完成的正確方法。**
 
 ### ShutdownMode:
