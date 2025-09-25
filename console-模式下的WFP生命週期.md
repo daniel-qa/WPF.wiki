@@ -1,0 +1,1 @@
+console 模式下的WFP生命週期
