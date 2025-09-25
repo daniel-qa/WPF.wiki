@@ -3,6 +3,39 @@
 
 在 App.xaml.cs 的 OnStartup 方法中，檢查參數並設定 ShutdownMode。這會確保 WPF 在啟動時就知道必須手動關閉。
 
+**this.ShutdownMode = ShutdownMode.OnExplicitShutdown;**
+
+
+```
+       protected override void OnStartup(StartupEventArgs e)
+        {
+            base.OnStartup(e);
+
+            string[] args = e.Args; // 這裡獲取命令列參數
+
+            if (args.Length == 1)
+            {
+                string param = args[0];                 
+
+                // 因會依站台分開獨立包裝執行檔，Console Mode，只管有沒有輸入正確參數 ( org,cn, ORG, CN), 來判斷執不執行 Console Mode
+                // Console 參數 ( CN, ORG) 會忽略大小寫
+
+                if (string.Equals(param, "ORG", StringComparison.OrdinalIgnoreCase) || string.Equals(param, "CN", StringComparison.OrdinalIgnoreCase))
+                {
+                    MyLib.HaveConsoleParam = true;
+
+                    //    關鍵：設定應用程式為手動關閉模式
+                    //    這將阻止 WPF 在 MainWindow 載入後或關閉後自動終止。
+                    this.ShutdownMode = ShutdownMode.OnExplicitShutdown;
+
+
+                    MyLib.ConsolLogToFile("Console Param = " + param);
+                }
+
+            }
+        }
+```
+
 
 ***
 
