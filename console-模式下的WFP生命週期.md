@@ -36,6 +36,14 @@
         }
 ```
 
+* 步驟二:
+
+結束 WPF
+
+```
+Application.Current.Shutdown();
+```
+
 
 ***
 
